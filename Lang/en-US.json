@@ -1,0 +1,17 @@
+{
+    "full_name": "Full Name",
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "register": "Register",
+    "dont have an account?": "Don't have an account?",
+    "already have an account?": "Already have an account?",
+    "registering...": "Registering...",
+    "logging in...": "Logging in...",
+    "please fix the errors": "Please fix the errors",
+    "please enter a valid email": "Please enter a valid email",
+    "please enter email": "Please enter email",
+    "password must be at least 6 characters": "Password must be at least 6",
+    "please enter a valid full name": "Please enter a valid full name",
+    "please enter a password": "Please enter a password"
+}

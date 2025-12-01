@@ -1,0 +1,17 @@
+{
+    "full_name": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "login": "تسجيل الدخول",
+    "register": "تسجيل",
+    "dont have an account?": "ليس لديك حساب؟",
+    "already have an account?": "هل لديك حساب بالفعل؟",
+    "registering...": "جارٍ التسجيل...",
+    "logging in...": "جارٍ تسجيل الدخول...",
+    "please fix the errors": "يرجى إصلاح الأخطاء",
+    "please enter a valid email": "يرجى إدخال بريد إلكتروني صالح",
+    "please enter email": "يرجى إدخال البريد الإلكتروني",
+    "password must be at least 6 characters": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل",
+    "please enter a valid full name": "يرجى إدخال اسم كامل صالح",
+    "please enter a password": "يرجى إدخال كلمة المرور"
+}
